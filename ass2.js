@@ -15,7 +15,7 @@ const student = {
   average: calculateAverage([20, 30, 40])
 };
 
-// console.log(student);
+
 
 
 console.log(calculateAverage([12, 20, 30]))
