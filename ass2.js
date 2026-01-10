@@ -18,12 +18,5 @@ const student = {
 
 
 
-console.log(calculateAverage([12, 20, 30]))
+console.log(calculateAverage([20, 40, 30]))
 ; // Output: 30.00
-
-function surname (firstName, lastName) {
-   let fullName = firstName + " " + lastName;
-    return `Fullname: ${fullName}`;
-}
-
-console.log(surname("olalekan", "adejumo"));
